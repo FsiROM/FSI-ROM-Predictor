@@ -56,8 +56,7 @@
 			"solver" : "structure",
 			"data_name" : "disp",
 			"abs_tolerance" : 1e-7,
-			"rel_tolerance" : 1e-12,
-            "removed_dofs"  : [896, 897, 900, 901]
+			"rel_tolerance" : 1e-12
 		},
 	    {
             "type"          : "relative_norm_previous_residual",

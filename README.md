@@ -39,8 +39,6 @@ The goal of this repository is reproducibility across multiple FSI settings.
 
 The used ROMs from the paper, for the two new examples, are saved in pickle files and are hosted externally.
 
-- Zenodo record: [	
-FSI-Online-ROM-Predictor-Data](https://zenodo.org/21860566)
 - Zenodo DOI: https://doi.org/10.5281/zenodo.22261698
 - The Zenodo repo has the same file tree as the current repo.
 
